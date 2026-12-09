@@ -290,6 +290,30 @@ code {
 .theme-toggle svg { stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; }
 .theme-toggle svg circle.sun { fill: none; }
 
+/* phone: brand row, then a scrollable nav strip so nothing overflows */
+@media (max-width: 47.99rem) {
+  .topbar-inner { flex-wrap: wrap; row-gap: .1rem; padding-block: .55rem .2rem; }
+  .brand { margin-right: auto; }
+  .nav {
+    order: 3;
+    width: 100%;
+    margin-inline: calc(-1 * var(--gutter));
+    padding-inline: var(--gutter);
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav ul { gap: .35rem; padding-block: .15rem .45rem; }
+  .nav a {
+    padding: .35rem .7rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    font-size: .82rem;
+  }
+  .brand-role { font-size: .7rem; }
+}
+
 /* ---------- hero ---------- */
 .hero {
   position: relative;
@@ -361,6 +385,7 @@ code {
   gap: .6rem;
   margin-top: 1.7rem;
 }
+.hero-actions .btn { flex: 1 1 auto; }
 
 .stats {
   display: grid;

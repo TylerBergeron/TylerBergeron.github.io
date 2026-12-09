@@ -1,0 +1,17 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Tyler Bergeron//Portfolio//EN
+N:Bergeron;Tyler;;;
+FN:Tyler Bergeron
+NICKNAME:Tyler
+TITLE:IT Support Specialist
+ROLE:CompTIA A+ and Network+ Certified
+EMAIL;TYPE=INTERNET,WORK:tylerbergeronit@outlook.com
+URL:https://example.com/
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/your-handle
+URL;TYPE=GitHub:https://github.com/your-username
+ADR;TYPE=WORK:;;;Joliet, Will County, IL;;;United States
+LABEL;TYPE=WORK:Joliet / Will County, Illinois
+NOTE:CompTIA A+ and Network+ certified IT support specialist. Remote IT support roles and local in-home IT help around Joliet / Will County, Illinois. Booking details coming soon - email is best for now.
+CATEGORIES:IT Support,Computer Repair,Network Support
+END:VCARD

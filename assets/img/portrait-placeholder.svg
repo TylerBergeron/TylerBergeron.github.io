@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Placeholder for a portrait photo">
+  <rect width="800" height="1000" fill="#f5f8f7"/>
+  <rect x="24" y="24" width="752" height="952" rx="18" fill="none" stroke="#cfd6d3" stroke-width="3" stroke-dasharray="14 12"/>
+  <circle cx="400" cy="420" r="118" fill="#e7f1ef" stroke="#0b6a5f" stroke-width="3"/>
+  <text x="400" y="452" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="96" font-weight="700" letter-spacing="2" fill="#0b6a5f">TB</text>
+  <text x="400" y="632" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="40" font-weight="700" fill="#131a22">Photo goes here</text>
+  <text x="400" y="686" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="28" fill="#56626f">Square-ish, ideally 800 by 1000 pixels</text>
+</svg>

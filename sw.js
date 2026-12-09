@@ -2,7 +2,7 @@
    Bump CACHE_VERSION whenever you change index.html, the CSS or the images,
    so visitors get the new version instead of the cached one. */
 
-var CACHE_VERSION = 'tb-portfolio-v2';
+var CACHE_VERSION = 'tb-portfolio-v3';
 var SHELL = [
   './',
   './index.html',

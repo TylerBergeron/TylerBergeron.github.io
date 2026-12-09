@@ -958,6 +958,8 @@ code {
     --rule: #ddd; --rule-strong: #bbb; --accent: #000; --accent-soft: #fff;
   }
   body { background: #fff; color: #111; font-size: 10.5pt; }
+  /* anything still waiting to scroll in must print at full opacity */
+  .reveal, .reveal.is-in { opacity: 1 !important; transform: none !important; }
   .topbar, .scroll-progress, .skip-link, .hero-actions, .hero-card,
   .timeline-tools, .skills-bar, .terminal, .palette, .footer-nav,
   .contact-actions, .micro, .status-pill, .strip { display: none !important; }
